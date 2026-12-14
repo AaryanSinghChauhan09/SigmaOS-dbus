@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-dbus
-- **Description:** (no description)
-- **Implementation:** 1 source file(s), ~382 LOC
-- **Language:** shell · **Maturity:** unknown
+- **Description:** D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules
+- **Implementation:** Rust crate — 1 source file(s), ~519 LOC
+- **Language:** rust · **Maturity:** beta
 - **Tests:** no `tests/` dir · **CI workflows:** 0
-- **Last commit:** feat: real D-Bus broker implementation closes dbus gap (2026-12-11)
-- **Working tree:** 5 uncommitted change(s)
+- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** —
+- **Provides:** dbus, sigmaos-dbus
 - **Depends on:** —
 
 ## AI agent rules for future development
