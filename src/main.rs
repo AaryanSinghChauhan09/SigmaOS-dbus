@@ -288,15 +288,20 @@ pub fn default_bus() -> MessageBus {
     bus
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "sigmaos-dbus — D-Bus broker\n\nUsage:\n  \
+const USAGE: &str = "sigmaos-dbus — D-Bus broker\n\nUsage:\n  \
         sigmaos-dbus list-services\n  \
         sigmaos-dbus activate <name>\n  \
         sigmaos-dbus send <dest> <path> <iface> <member>\n  \
-        sigmaos-dbus monitor"
-    );
+        sigmaos-dbus monitor";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn fail(msg: &str) -> ExitCode {
@@ -307,7 +312,7 @@ fn fail(msg: &str) -> ExitCode {
 fn main() -> ExitCode {
     let args: Vec<String> = env::args().skip(1).collect();
     if args.is_empty() || args.iter().any(|a| a == "-h" || a == "--help") {
-        usage();
+        help();
     }
 
     let mut bus = default_bus();
