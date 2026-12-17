@@ -22,3 +22,7 @@ cargo fmt --check
 ## Component notes
 
 - SigmaOS component
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dbus-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
