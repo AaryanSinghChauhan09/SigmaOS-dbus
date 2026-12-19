@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 #![forbid(unsafe_code)]
 //! sigmaos-dbus — D-Bus message broker integration for SigmaOS.
-//! Debian equivalent: dbus (libdbus-1, dbus-daemon)
 
 use std::collections::HashMap;
 use std::env;
@@ -311,7 +310,10 @@ fn fail(msg: &str) -> ExitCode {
 
 fn main() -> ExitCode {
     let args: Vec<String> = env::args().skip(1).collect();
-    if args.is_empty() || args.iter().any(|a| a == "-h" || a == "--help") {
+    if args.is_empty() {
+        usage();
+    }
+    if args.iter().any(|a| a == "-h" || a == "--help") {
         help();
     }
 
