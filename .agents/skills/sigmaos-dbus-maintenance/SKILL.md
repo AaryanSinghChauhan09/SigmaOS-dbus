@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dbus-maintenance
-description: Maintain SigmaOS-dbus (component): D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules
+description: "Maintain SigmaOS-dbus (component): D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules"
 ---
 
 # SigmaOS-dbus Maintenance & Parity Skill
