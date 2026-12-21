@@ -4,7 +4,7 @@ D-Bus-compatible message bus: method-call/signal routing, name ownership, activa
 
 ## Overview
 
-`SigmaOS-dbus` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-dbus` — D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
