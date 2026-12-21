@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dbus
 - **Description:** D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules
-- **Implementation:** Rust crate — 1 source file(s), ~526 LOC
+- **Implementation:** Rust — 2 source file(s), ~543 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** beta
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
