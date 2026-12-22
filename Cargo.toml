@@ -3,7 +3,7 @@ name = "sigmaos-dbus"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "D-Bus-compatible message bus for SigmaOS"
+description = "D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules"
 
 [[bin]]
 name = "sigmaos-dbus"
