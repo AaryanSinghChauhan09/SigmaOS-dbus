@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  dbus  sigmaos-dbus
+- Provides:  `sigmaos-dbus`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
