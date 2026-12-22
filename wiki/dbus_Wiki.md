@@ -6,7 +6,7 @@ D-Bus-compatible message bus: method-call/signal routing, name ownership, activa
 
 SigmaOS-dbus is a SigmaOS component. **Language:** rust · **Kind:** component
 
-**Provides:** `dbus` `sigmaos-dbus`
+**Provides:** `sigmaos-dbus`
 
 **Depends on:** (none)
 
