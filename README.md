@@ -7,7 +7,7 @@ rules.
 - **Category:** system
 - **Engine:** messaging
 - **Language:** Rust
-- **Provides:** dbus, sigmaos-dbus
+- **Provides:** `sigmaos-dbus`
 
 Part of the SigmaOS multi-repository component ecosystem.
 
