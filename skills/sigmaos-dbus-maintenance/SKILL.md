@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-dbus` code, tests, manifests, or docu
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | "dbus", "sigmaos-dbus" |
+| **Provides** | "sigmaos-dbus" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
