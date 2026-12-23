@@ -7,7 +7,7 @@ license = "GPL-3.0-or-later"
 description = "D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules"
 
 [contract]
-provides = ["sigmaos-dbus"]
+provides = ["dbus", "sigmaos-dbus"]
 depends_on = []
 
 [maturity]
