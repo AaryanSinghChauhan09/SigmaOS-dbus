@@ -34,7 +34,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `beta`
+- **Declared maturity:** `Beta`
 - **Next milestone:** Wire-format codec and unix-socket transport
 - **Test evidence:** Inline unit tests cover bus-name/object-path/interface validation, message routing, service activation
 - Declared next milestone: Wire-format codec and unix-socket transport

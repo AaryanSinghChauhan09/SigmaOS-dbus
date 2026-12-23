@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-dbus
 - **Description:** D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules
 - **Implementation:** Rust — 2 source file(s), ~543 LOC + 1 shell script(s), ~4 LOC
-- **Language:** rust · **Maturity:** beta
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `beta`
+- **Declared maturity:** `Beta`
 - **Next milestone:** Wire-format codec and unix-socket transport
 - **Test evidence:** Inline unit tests cover bus-name/object-path/interface validation, message routing, service activation
 - Declared next milestone: Wire-format codec and unix-socket transport

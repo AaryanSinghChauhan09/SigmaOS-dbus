@@ -11,6 +11,6 @@ provides = ["sigmaos-dbus"]
 depends_on = []
 
 [maturity]
-status = "beta"
+status = "Beta"
 test_evidence = "Inline unit tests cover bus-name/object-path/interface validation, message routing, service activation"
 next_milestone = "Wire-format codec and unix-socket transport"
