@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-dbus` (`Networking, IPC & Protocols`) wi
 
 - **Debian Benchmark:** Debian `NetworkManager` / `systemd-networkd` / `iproute2` / `nftables` clean separation
 - **Linux Mint Benchmark:** Linux Mint zero-config Wi-Fi/Bluetooth tray UX and offline-friendly diagnostics
-- **Contract:** `provides`: `sigmaos-dbus` · `depends_on`: none
+- **Contract:** `provides`: `dbus`, `sigmaos-dbus` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
 
