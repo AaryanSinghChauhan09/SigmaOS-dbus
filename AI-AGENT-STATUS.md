@@ -18,7 +18,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git
 - **Unpushed commits:** 0
-- **Registry:** declared in COMPONENTS.toml
+- **Registry:** NOT in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** dbus, sigmaos-dbus
 - **Depends on:** —
